@@ -1,0 +1,23 @@
+# ESP-IDF / build (optional local experiments)
+build/
+sdkconfig
+sdkconfig.old
+dependencies.lock
+managed_components/
+components/lvgl/
+
+# EEZ Studio local state (keep fonts/ and main/ui/ committed)
+*.eez-project-ui-state
+**/.eez-project-build
+
+# Tooling / IDE
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+
+# Python / misc
+__pycache__/
+*.pyc
+.venv/
