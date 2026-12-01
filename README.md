@@ -1,4 +1,4 @@
-# s3watchInterface
+# Arcane Watch UI
 
 <img src="docs/screenshot-home.jpg" alt="Arcane Watch home screen" height="200">
 
