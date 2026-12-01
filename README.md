@@ -1,6 +1,6 @@
 # s3watchInterface
 
-![Arcane Watch home screen](docs/screenshot-home.jpg)
+<img src="docs/screenshot-home.jpg" alt="Arcane Watch home screen" height="200">
 
 UI-only project for the **Waveshare ESP32-S3 Touch LCD 2.06"** (410×502, BGR), designed in **EEZ Studio** for **LVGL 9.4**.
 
